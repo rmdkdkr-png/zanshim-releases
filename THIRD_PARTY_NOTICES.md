@@ -51,7 +51,7 @@ Terje Mathisen, Niklas Frykholm, Andy Hill, Casey Muratori, John Bolton, Gargaj,
 
 ## 무기 가드 효과음
 
-무기로 베기를 막을 때는 잔심의 폴리 작업에서 만들고 《낙조일합》 41판에 사용한 효과음을 재생합니다. 금속 뒤집개와 공구, 그릇의 충돌음을 겹친 뒤 공명과 마찰음을 합성했습니다. 앱 소스의 `source/payload/assets/zanshim_audio/quiet.zip` 안에 `clips/guard41.wav`로 들어 있습니다.
+무기로 베기를 막을 때 잔심에서 제작한 금속 충돌음이 납니다. 금속 뒤집개와 공구, 그릇의 충돌음을 겹친 뒤 공명과 마찰음을 합성했습니다. 앱 소스의 `source/payload/assets/zanshim_audio/quiet.zip` 안에 `clips/guard41.wav`로 들어 있습니다.
 
 Freesound에서 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)으로 공개한 녹음 세 건을 사용했습니다.
 
