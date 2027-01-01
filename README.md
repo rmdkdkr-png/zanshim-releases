@@ -1,17 +1,19 @@
-# 잔심 R40 v171
+# 잔심 R40 v177
 
-## [안드로이드 APK 다운로드 · 15.4 MB](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v171/Zanshim-R40-v171-arm64.apk)
+## [안드로이드 APK 다운로드 · 15.75 MB](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v177/Zanshim-R40-v177-arm64.apk)
 
 잔심은 네오지오 포켓 컬러판 《사무라이 쇼다운! 2》를 한글로 즐길 수 있는 안드로이드용 비공식 무료 실행기입니다. 16:9 대전 화면과 캐릭터 채색, 모션팩, 배경음과 음성을 담았습니다.
 
-[릴리스와 파일 확인](https://github.com/rmdkdkr-png/zanshim-releases/releases/tag/r40-v171) · [본앱 소스 ZIP](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v171/zanshim-r40-v171-player-source.zip) · [구성요소와 출처](THIRD_PARTY_NOTICES.md)
+[릴리스와 파일 확인](https://github.com/rmdkdkr-png/zanshim-releases/releases/tag/r40-v177) · [본앱 소스 ZIP](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v177/zanshim-r40-v177-player-source.zip) · [구성요소와 출처](THIRD_PARTY_NOTICES.md)
+
+**이번 공개판**에서는 검객이 몸을 돌리거나 검을 거둘 때 머리카락과 옷, 칼자루에 다른 색이 섞이던 부분을 고쳤습니다. 리그에는 **연날리기 마당**, **달빛 천문대**, **비단 염색장**이 추가됐습니다. 대전 중 **▶▶**를 누르고 있으면 4배속으로 진행합니다.
 
 ## 설치와 첫 실행
 
 - **기기**　안드로이드 8.0 이상, 64비트 ARM(`arm64-v8a`), OpenGL ES 2.0 이상. 터치로 플레이할 수 있고 물리 패드도 지원합니다.
 - **준비물**　본앱 APK와 본인이 보유한 포켓 컬러 세계판 원본 롬 한 개. 게임 롬은 제공하지 않습니다.
 
-1. `Zanshim-R40-v171-arm64.apk`를 설치합니다. **기존 정식판 사용자**는 진행 중인 리그 경기를 마치고 앱을 지우지 않은 채 업데이트하세요.
+1. `Zanshim-R40-v177-arm64.apk`를 설치합니다. **기존 정식판 사용자**는 진행 중인 리그 경기를 마치고 앱을 지우지 않은 채 업데이트하세요.
 2. 잔심 홈에서 **사무라이 쇼다운! 2**를 고릅니다. 이미 롬이 등록돼 있으면 바로 타이틀이 뜹니다. 처음에는 **롬 관리 → 롬 파일 선택**에서 원본 파일을 고르세요.
 3. **등록 완료**가 뜨면 **B**로 홈에 돌아가 게임을 고릅니다. 타이틀에서 **A**를 누르면 모드 목록이 열립니다.
 
@@ -45,6 +47,7 @@
 | 기본 공격 | **A**를 짧게 누르면 약베기, 길게 누르면 강베기입니다. **B**는 발차기입니다. |
 | 기술 | **방향키 + SP**로 배치한 기술을 씁니다. |
 | **A+B** | 일반 대전에서는 분노 폭발, 귀무자 도장에서는 받아치기입니다. |
+| 빠른감기 | 플레이 중 터치 패드의 **▶▶**나 물리 패드의 **R2**(기본값)를 누르고 있는 동안 4배속으로 진행합니다. |
 | 기술 배치 | 대전 중 **MENU → 기술·카드 → 기술 배치**에서 방향별로 지정 |
 | 컬렉션 | 소장 카드에서 **A** 상세, **A+B** 앞뒤 전환, **SP** 확대·축소 |
 | 게임에서 나오기 | **MENU → 나가기 → 타이틀로** 또는 **앱 홈으로** |
@@ -54,13 +57,14 @@
 홈의 **설정**에서 좌우로 탭을 옮기고 상하로 항목을 고릅니다. 값을 바꿀 때는 **A → 좌우 → A**로 확정하세요. **B**는 편집을 취소합니다.
 
 - **소리**에서 배경음과 효과음을 따로 조절합니다. 처음 설치하면 배경음 40%, 효과음 100%입니다. 음성은 효과음에 포함됩니다. 기존에 저장한 값은 유지됩니다.
-- **화면 → 도트 표현**에서 확대 방식을 고릅니다. **픽셀(또렷)** 옵션은 **zadpos**의 [Sharp-Shimmerless](https://github.com/Woohyun-Kang/Sharp-Shimmerless-Shader)를 사용합니다. 기본값 **부드럽게**에는 **Andrea Mazzoleni**의 Scale2x와 **Eric Johnston**의 EPX 규칙을 적용했습니다. [화면 필터와 제작자](THIRD_PARTY_NOTICES.md#화면-필터와-제작자)에서 원본을 확인할 수 있습니다.
+- 화면 확대는 **zadpos**의 [Sharp-Shimmerless](https://github.com/Woohyun-Kang/Sharp-Shimmerless-Shader)로 고정했습니다. [화면 필터와 제작자](THIRD_PARTY_NOTICES.md#화면-필터와-제작자)에서 구현과 출처를 확인할 수 있습니다.
+- 대전 화면 **상단 중앙의 시계**를 짧게 누르면 LCD 라인, 빛 번짐, 가장자리 어둡게가 **끔 → 약 → 중 → 강 → 끔** 순서로 함께 바뀝니다. 따로 맞추려면 **MENU → 화면·소리**를 여세요. 빛 번짐은 120Hz 분리 표시에서만 적용됩니다.
 - **화면**에서 모션팩을 꺼도 채색과 프레임 보간은 유지됩니다. 대전 중에는 **MENU → 화면·소리**에서 모션팩과 음량을 바꿀 수 있습니다.
 - **조작 및 배치 → 화면 · 버튼 배치**에서 화면이나 버튼을 끌어 놓으면 위치가 저장됩니다. 물리 패드는 **조작 및 배치 → 물리 패드 매핑**에서 지정하세요.
 - **MENU → 저장·불러오기**에서 싱글 진행을 슬롯 1~3에 저장합니다. 빠른 작업은 마지막으로 사용한 슬롯을 씁니다. 리그는 경기 시작 후 **리그 저장**을 사용하며 스페셜은 슬롯 저장을 지원하지 않습니다.
 
 앱은 선택한 롬을 앱 전용 공간에 복사합니다. 원본은 그대로 두며 인터넷이나 전체 저장소 접근 권한을 요구하지 않습니다. **설정 → 관리 → 설정 초기화**를 해도 등록한 롬, 카드, 리그와 저장 기록, 키 매핑과 배치가 남습니다. 앱을 삭제하거나 앱 데이터를 지우면 기록을 잃을 수 있습니다.
 
-v171은 PC에서 검수했습니다. 휴대폰 기종에 따라 화면·소리·반응 속도에 차이가 있을 수 있습니다. 원작과 상표의 권리는 각 권리자에게 있습니다.
+v177은 PC에서 검수했으며 안드로이드 실기에서의 동작은 확인하지 못했습니다. 휴대폰 기종에 따라 화면·소리·반응 속도에 차이가 있을 수 있습니다. 원작과 상표의 권리는 각 권리자에게 있습니다.
 
-[한글패치팀](https://github.com/rmdkdkr-png/KrPatch)이 한글 타이틀 로고를 제작했습니다. 앱에는 모드별 조작과 진행을 설명하는 플레이·시연 화면 25장이 들어 있습니다. 원작 게임의 저작권은 SNK에 있습니다. 일부 한국어 음성과 효과음은 [ElevenLabs](https://elevenlabs.io/)로 제작했습니다. 라이선스 전문은 [본앱 소스 ZIP](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v171/zanshim-r40-v171-player-source.zip)의 `source/LICENSES/`에 있습니다.
+[한글패치팀](https://github.com/rmdkdkr-png/KrPatch)이 한글 타이틀 로고를 제작했습니다. 앱에는 모드별 조작과 진행을 설명하는 플레이·시연 화면 25장이 들어 있습니다. 원작 게임의 저작권은 SNK에 있습니다. 일부 한국어 음성과 효과음은 [ElevenLabs](https://elevenlabs.io/)로 제작했습니다. 라이선스 전문은 [본앱 소스 ZIP](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v177/zanshim-r40-v177-player-source.zip)의 `source/LICENSES/`에 있습니다.
