@@ -63,4 +63,4 @@ Freesound에서 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)으
 
 쿠로코의 한국어 호명과 심판 음성 일부, 베기 효과음은 [ElevenLabs](https://elevenlabs.io/)로 제작했습니다. `KUROKO-VOICE.txt`는 아수라·유가·모로즈미 타이잔·시키의 한국어 호명 네 건에 대한 고지입니다.
 
-잔심은 비영리 팬 프로젝트입니다. SNK의 공식 제품 또는 제휴 제품이 아닙니다. 원작과 상표의 권리는 각 권리자에게 있습니다. 관련 문의는 이 저장소의 [이슈](https://github.com/rmdkdkr-png/zanshim-releases/issues)로 보내 주세요. 원본 게임 파일은 첨부하지 마세요.
+잔심은 비영리 팬 프로젝트입니다. SNK의 공식 제품 또는 제휴 제품이 아닙니다. 원작과 상표의 권리는 각 권리자에게 있습니다. 오류 제보와 개선 의견, 권리 관련 문의 및 수정·삭제 요청은 [디시인사이드 레트로게임기 갤러리의 잔심 배포 글](https://m.dcinside.com/board/retrogame/280056?headid=50)에 댓글로 남겨 주세요. 댓글은 공개되므로 개인정보와 원본 게임 파일은 올리지 마세요.

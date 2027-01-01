@@ -3,7 +3,7 @@
 > **잔심은 무료로 배포하는 비공식·비영리 팬메이드 프로젝트입니다.**  
 > 원작사 SNK와의 제휴 없이 독립적으로 제작했습니다. 원작의 저작권과 상표권은 각 권리자에게 있습니다.  
 > 게임 롬은 제공하지 않습니다. 플레이하려면 본인이 보유한 원본 롬이 필요합니다.  
-> 권리 관련 문의나 수정·삭제 요청은 [GitHub 이슈](https://github.com/rmdkdkr-png/zanshim-releases/issues)로 보내 주세요. 원본 게임 파일은 첨부하지 마세요.
+> 오류 제보와 개선 의견, 권리 관련 문의 및 수정·삭제 요청은 [디시인사이드 레트로게임기 갤러리의 잔심 배포 글](https://m.dcinside.com/board/retrogame/280056?headid=50)에 댓글로 남겨 주세요. 댓글은 공개되므로 개인정보와 원본 게임 파일은 올리지 마세요.
 
 ## [안드로이드 APK 다운로드 · 15.75 MB](https://github.com/rmdkdkr-png/zanshim-releases/releases/download/r40-v177/Zanshim-R40-v177-arm64.apk)
 
